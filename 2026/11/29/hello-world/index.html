@@ -521,7 +521,7 @@
         
         <span class="post-meta-word-count">
           <span class="material-symbols-outlined md-18">description</span>
-          444 字
+          440 字
         </span>
         <span class="post-meta-reading-time">
           <span class="material-symbols-outlined md-18">schedule</span>
@@ -686,9 +686,6 @@
     
       
         
-          
-
-        
       
     
       
@@ -699,8 +696,6 @@
         
       
     
-      
-        
       
     
       
@@ -716,10 +711,6 @@
 
 <div class="sticky-widgets">
   
-    
-      
-        
-      
     
       
         
@@ -976,6 +967,8 @@
     
       
     
+      
+    
   
 </div>
 
@@ -1029,7 +1022,7 @@
       
       <span class="post-meta-badge badge-wordcount">
         <span class="material-symbols-outlined" aria-hidden="true">trending_up</span>
-        <span>444 字</span>
+        <span>440 字</span>
       </span>
       
 
@@ -1079,16 +1072,12 @@
         >
           <p>Welcome to <a target="_blank" rel="noopener" href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a target="_blank" rel="noopener" href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a target="_blank" rel="noopener" href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a target="_blank" rel="noopener" href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p>
 <h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo new <span class="string">&quot;My New Post&quot;</span></span><br></pre></td></tr></table></figure>
-
 <p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/writing.html">Writing</a></p>
 <h3 id="Run-server"><a href="#Run-server" class="headerlink" title="Run server"></a>Run server</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo server</span><br></pre></td></tr></table></figure>
-
 <p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/server.html">Server</a></p>
 <h3 id="Generate-static-files"><a href="#Generate-static-files" class="headerlink" title="Generate static files"></a>Generate static files</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo generate</span><br></pre></td></tr></table></figure>
-
 <p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/generating.html">Generating</a></p>
 <h3 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo deploy</span><br></pre></td></tr></table></figure>
-
 <p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>
 
         </div>
@@ -1281,64 +1270,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
     <!-- Comments section -->
     
-    <section class="post-comments" aria-label="评论">
-      
-<div class="comments-container">
-  <div class="comments-title">评论</div>
-  <div class="giscus-wrapper" id="giscus-container"></div>
-</div>
-
-<script>
-(function() {
-  function loadGiscus() {
-    var container = document.getElementById('giscus-container');
-    if (!container) return;
-
-    // Clear previous iframe/script to prevent duplicates after PJAX page swaps
-    container.innerHTML = '';
-
-    // Auto-detect dark mode
-    var isDark = document.documentElement.classList.contains('dark') ||
-                 document.documentElement.getAttribute('data-theme') === 'dark';
-    var giscusTheme = isDark ? 'dark' : 'light';
-
-    var script = document.createElement('script');
-    script.src = 'https://giscus.app/client.js';
-    script.setAttribute('data-repo', 'lkdenchin/hexo-blog-comments');
-    script.setAttribute('data-repo-id', 'R_kgDORXaOrA');
-    script.setAttribute('data-category', 'Announcements');
-    script.setAttribute('data-category-id', 'DIC_kwDORXaOrM4C3F8Y');
-    script.setAttribute('data-mapping', 'pathname');
-    script.setAttribute('data-strict', '0');
-    script.setAttribute('data-reactions-enabled', '1');
-    script.setAttribute('data-emit-metadata', '1');
-    script.setAttribute('data-input-position', 'top');
-    script.setAttribute('data-theme', giscusTheme);
-    script.setAttribute('data-lang', 'zh-CN');
-    script.setAttribute('data-loading', 'lazy');
-    script.crossOrigin = 'anonymous';
-    script.async = true;
-
-    container.appendChild(script);
-  }
-
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', loadGiscus);
-  } else {
-    loadGiscus();
-  }
-  document.addEventListener('pjax:complete', loadGiscus);
-
-  // Send postMessage to Giscus iframe when theme mode changes
-  window.addEventListener('message', function(e) {
-    if (e.origin !== 'https://giscus.app') return;
-  });
-})();
-</script>
-
-
-    </section>
-    
   </main>
 
   <!-- ===== Right Sidebar ===== -->
@@ -1357,15 +1288,6 @@ document.addEventListener('DOMContentLoaded', function() {
     
       
     
-      
-    
-      
-    
-      
-        
-        
-
-
       
     
       
@@ -1438,6 +1360,10 @@ document.addEventListener('DOMContentLoaded', function() {
 
       
     
+      
+        
+      
+        
       
         
       
@@ -1958,7 +1884,7 @@ document.addEventListener('DOMContentLoaded', function() {
               <span class="material-symbols-outlined">dns</span>
             </span>
             <span class="grid-item-name">Node</span>
-            <span class="grid-item-value">v24.22.3</span>
+            <span class="grid-item-value">v22.19.0</span>
           </div>
           <div class="site-info-grid-item">
             <span class="grid-item-icon">
@@ -1975,7 +1901,7 @@ document.addEventListener('DOMContentLoaded', function() {
             <span class="material-symbols-outlined">schedule</span>
           </div>
           <div class="site-info-card-label">构建时间</div>
-          <div class="site-info-card-value">2026/11/29 16:19:10</div>
+          <div class="site-info-card-value">2026/11/29 16:52:23</div>
         </div>
 
         <!-- System Info -->
@@ -2257,7 +2183,7 @@ if (!window._siteInfoToggleBound) {
 <!-- UI Scripts -->
 <script src="/js/ui/display-settings.js"></script>
 <script>
-  window.__SEARCH_PATH__ = '/local-search.xml';
+  window.__SEARCH_PATH__ = '/search.xml';
 </script>
 <script src="/js/ui/search.js"></script>
 <script src="/js/ui/toc.js"></script>
@@ -2728,7 +2654,7 @@ if (!window._siteInfoToggleBound) {
     // 1. Site running days calculation (use theme site start date first)
     var runningDaysEl = document.getElementById('site-running-days');
     if (runningDaysEl) {
-      var startDateStr = '2025-01-01';
+      var startDateStr = '2026-11-29';
       if (startDateStr) {
         var diff = Date.now() - new Date(startDateStr).getTime();
         var days = Math.floor(diff / (1000 * 60 * 60 * 24));

@@ -581,64 +581,6 @@
 
     <!-- Comments (for pages that support it: guestbook, about, etc.) -->
     
-    <section class="page-comments" aria-label="评论">
-      
-<div class="comments-container">
-  <div class="comments-title">评论</div>
-  <div class="giscus-wrapper" id="giscus-container"></div>
-</div>
-
-<script>
-(function() {
-  function loadGiscus() {
-    var container = document.getElementById('giscus-container');
-    if (!container) return;
-
-    // Clear previous iframe/script to prevent duplicates after PJAX page swaps
-    container.innerHTML = '';
-
-    // Auto-detect dark mode
-    var isDark = document.documentElement.classList.contains('dark') ||
-                 document.documentElement.getAttribute('data-theme') === 'dark';
-    var giscusTheme = isDark ? 'dark' : 'light';
-
-    var script = document.createElement('script');
-    script.src = 'https://giscus.app/client.js';
-    script.setAttribute('data-repo', 'lkdenchin/hexo-blog-comments');
-    script.setAttribute('data-repo-id', 'R_kgDORXaOrA');
-    script.setAttribute('data-category', 'Announcements');
-    script.setAttribute('data-category-id', 'DIC_kwDORXaOrM4C3F8Y');
-    script.setAttribute('data-mapping', 'pathname');
-    script.setAttribute('data-strict', '0');
-    script.setAttribute('data-reactions-enabled', '1');
-    script.setAttribute('data-emit-metadata', '1');
-    script.setAttribute('data-input-position', 'top');
-    script.setAttribute('data-theme', giscusTheme);
-    script.setAttribute('data-lang', 'zh-CN');
-    script.setAttribute('data-loading', 'lazy');
-    script.crossOrigin = 'anonymous';
-    script.async = true;
-
-    container.appendChild(script);
-  }
-
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', loadGiscus);
-  } else {
-    loadGiscus();
-  }
-  document.addEventListener('pjax:complete', loadGiscus);
-
-  // Send postMessage to Giscus iframe when theme mode changes
-  window.addEventListener('message', function(e) {
-    if (e.origin !== 'https://giscus.app') return;
-  });
-})();
-</script>
-
-
-    </section>
-    
   </main>
 
   
@@ -874,7 +816,7 @@
 <!-- UI Scripts -->
 <script src="/js/ui/display-settings.js"></script>
 <script>
-  window.__SEARCH_PATH__ = '/local-search.xml';
+  window.__SEARCH_PATH__ = '/search.xml';
 </script>
 <script src="/js/ui/search.js"></script>
 <script src="/js/ui/toc.js"></script>
@@ -1345,7 +1287,7 @@
     // 1. Site running days calculation (use theme site start date first)
     var runningDaysEl = document.getElementById('site-running-days');
     if (runningDaysEl) {
-      var startDateStr = '2025-01-01';
+      var startDateStr = '2026-11-29';
       if (startDateStr) {
         var diff = Date.now() - new Date(startDateStr).getTime();
         var days = Math.floor(diff / (1000 * 60 * 60 * 24));
