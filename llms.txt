@@ -1,0 +1,17 @@
+﻿# 芥舟小筑
+> 草芥为舟，小水洼里也能自在航行。
+
+## Key Pages
+- [主页](https://liu134921.github.io/)
+- [归档](https://liu134921.github.io/archive/)
+- [关于我](https://liu134921.github.io/about/)
+- [友链](https://liu134921.github.io/friends/): 这里是我的朋友们，欢迎互相访问交流
+- [留言](https://liu134921.github.io/guestbook/): 欢迎在这里留下你的足迹，分享你的想法和建议
+- [动态](https://liu134921.github.io/dynamic/): 随手记下此刻的想法与日常。
+- [项目](https://liu134921.github.io/projects/): 这里展示我开发过的项目
+- [相册](https://liu134921.github.io/gallery/): 记录生活中的美好瞬间
+- [书签导航](https://liu134921.github.io/booknav/): 收藏一些好用的网站，按分类整理
+- [打赏](https://liu134921.github.io/sponsor/): 如果我的内容对你有帮助，欢迎通过以下方式打赏我，你的支持是我持续创作的动力！
+
+## Recent Posts
+- [Hello World](https://liu134921.github.io/posts/hello-world/)
