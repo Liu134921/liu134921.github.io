@@ -3,10 +3,19 @@
   <id>https://liu134921.github.io/</id>
   <title type="text">银盐简记</title>
   <subtitle type="text">写代码，读书，随手记点东西。</subtitle>
-  <updated>2026-12-19T21:54:41.781Z</updated>
+  <updated>2026-12-20T00:00:00.000Z</updated>
   <author><name>X_XGL_</name></author>
   <link rel="alternate" href="https://liu134921.github.io/"/>
   <link rel="self" href="https://liu134921.github.io/atom.xml"/>
   <generator uri="https://github.com/CuteLeaf/Firefly">Firefly v6.17.0</generator>
-
+    <entry>
+      <id>https://liu134921.github.io/posts/hello/</id>
+      <title type="text">开站</title>
+      <published>2026-12-20T00:00:00.000Z</published>
+      <updated>2026-12-20T00:00:00.000Z</updated>
+      <author><name>X_XGL_</name></author>
+      <link rel="alternate" href="https://liu134921.github.io/posts/hello/"/>
+      <summary type="text">换了个新地方，先留个占位，之后慢慢写。</summary>
+      <content type="html"><![CDATA[<p>站点重建完了。旧文章没搬过来，这里先放一篇占位，之后想写什么直接替换掉这篇就行。</p>]]></content>
+    </entry>
 </feed>
