@@ -1,0 +1,100 @@
+/* 银盐简记 · giscus 深色主题：Catppuccin Mocha + 灰蓝主色 (#94a9cb) */
+/*! MIT License
+ * Copyright (c) 2018 GitHub Inc.
+ * https://github.com/primer/primitives/blob/main/LICENSE
+ */
+
+main {
+  --color-prettylights-syntax-comment: #6c7086;
+  --color-prettylights-syntax-constant: #89b4fa;
+  --color-prettylights-syntax-entity: #cba6f7;
+  --color-prettylights-syntax-storage-modifier-import: #cdd6f4;
+  --color-prettylights-syntax-entity-tag: #a6e3a1;
+  --color-prettylights-syntax-keyword: #f38ba8;
+  --color-prettylights-syntax-string: #a6e3a1;
+  --color-prettylights-syntax-variable: #fab387;
+  --color-prettylights-syntax-brackethighlighter-unmatched: #f85149;
+  --color-prettylights-syntax-invalid-illegal-text: #f0f6fc;
+  --color-prettylights-syntax-invalid-illegal-bg: #8e1519;
+  --color-prettylights-syntax-carriage-return-text: #f0f6fc;
+  --color-prettylights-syntax-carriage-return-bg: #b62324;
+  --color-prettylights-syntax-string-regexp: #94e2d5;
+  --color-prettylights-syntax-markup-list: #fab387;
+  --color-prettylights-syntax-markup-heading: #89b4fa;
+  --color-prettylights-syntax-markup-italic: #cdd6f4;
+  --color-prettylights-syntax-markup-bold: #cdd6f4;
+  --color-prettylights-syntax-markup-deleted-text: #ffdcd7;
+  --color-prettylights-syntax-markup-deleted-bg: #67060c;
+  --color-prettylights-syntax-markup-inserted-text: #aff5b4;
+  --color-prettylights-syntax-markup-inserted-bg: #033a16;
+  --color-prettylights-syntax-markup-changed-text: #ffdfb6;
+  --color-prettylights-syntax-markup-changed-bg: #5a1e02;
+  --color-prettylights-syntax-markup-ignored-text: #c9d1d9;
+  --color-prettylights-syntax-markup-ignored-bg: #1158c7;
+  --color-prettylights-syntax-meta-diff-range: #d2a8ff;
+  --color-prettylights-syntax-brackethighlighter-angle: #8b949e;
+  --color-prettylights-syntax-sublimelinter-gutter-mark: #484f58;
+  --color-prettylights-syntax-constant-other-reference-link: #a5d6ff;
+  --color-btn-text: #cdd6f4;
+  --color-btn-bg: #313244;
+  --color-btn-border: rgb(205 214 244 / 12%);
+  --color-btn-shadow: 0 0 transparent;
+  --color-btn-inset-shadow: 0 0 transparent;
+  --color-btn-hover-bg: #45475a;
+  --color-btn-hover-border: #585b70;
+  --color-btn-active-bg: #585b70;
+  --color-btn-active-border: #6c7086;
+  --color-btn-selected-bg: #181825;
+  --color-btn-primary-text: #11111b;
+  --color-btn-primary-bg: #94a9cb;
+  --color-btn-primary-border: rgb(148 169 203 / 40%);
+  --color-btn-primary-shadow: 0 0 transparent;
+  --color-btn-primary-inset-shadow: 0 0 transparent;
+  --color-btn-primary-hover-bg: #a6b9d8;
+  --color-btn-primary-hover-border: rgb(166 185 216 / 50%);
+  --color-btn-primary-selected-bg: #94a9cb;
+  --color-btn-primary-selected-shadow: 0 0 transparent;
+  --color-btn-primary-disabled-text: rgb(17 17 27 / 70%);
+  --color-btn-primary-disabled-bg: rgb(148 169 203 / 45%);
+  --color-btn-primary-disabled-border: rgb(148 169 203 / 25%);
+  --color-action-list-item-default-hover-bg: rgb(148 169 203 / 12%);
+  --color-segmented-control-bg: rgb(49 50 68 / 80%);
+  --color-segmented-control-button-bg: #1e1e2e;
+  --color-segmented-control-button-selected-border: #6c7086;
+  --color-fg-default: #cdd6f4;
+  --color-fg-muted: #a6adc8;
+  --color-fg-subtle: #9399b2;
+  --color-canvas-default: #1e1e2e;
+  --color-canvas-overlay: #1e1e2e;
+  --color-canvas-inset: #181825;
+  --color-canvas-subtle: #181825;
+  --color-border-default: #45475a;
+  --color-border-muted: #313244;
+  --color-neutral-muted: rgb(108 112 134 / 30%);
+  --color-accent-fg: #94a9cb;
+  --color-accent-emphasis: #94a9cb;
+  --color-accent-muted: rgb(148 169 203 / 40%);
+  --color-accent-subtle: rgb(148 169 203 / 14%);
+  --color-success-fg: #a6e3a1;
+  --color-attention-fg: #f9e2af;
+  --color-attention-muted: rgb(249 226 175 / 35%);
+  --color-attention-subtle: rgb(249 226 175 / 12%);
+  --color-danger-fg: #f38ba8;
+  --color-danger-muted: rgb(243 139 168 / 35%);
+  --color-danger-subtle: rgb(243 139 168 / 12%);
+  --color-primer-shadow-inset: 0 0 transparent;
+  --color-scale-gray-7: #313244;
+  --color-scale-blue-8: #3a4a66;
+
+  /*! Extensions from @primer/css/alerts/flash.scss */
+  --color-social-reaction-bg-hover: var(--color-scale-gray-7);
+  --color-social-reaction-bg-reacted-hover: var(--color-scale-blue-8);
+}
+
+main .pagination-loader-container {
+  background-image: url("https://github.com/images/modules/pulls/progressive-disclosure-line-dark.svg");
+}
+
+main .gsc-loading-image {
+  background-image: url("https://github.githubassets.com/images/mona-loading-dark.gif");
+}
