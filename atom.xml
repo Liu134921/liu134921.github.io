@@ -1,21 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://liu134921.github.io/</id>
-  <title type="text">芥舟小筑</title>
-  <subtitle type="text">草芥为舟，小水洼里也能自在航行。</subtitle>
-  <updated>2026-12-05T00:00:00.000Z</updated>
+  <title type="text">银盐简记</title>
+  <subtitle type="text">写代码，读书，随手记点东西。</subtitle>
+  <updated>2026-12-19T21:44:25.603Z</updated>
   <author><name>X_XGL_</name></author>
   <link rel="alternate" href="https://liu134921.github.io/"/>
   <link rel="self" href="https://liu134921.github.io/atom.xml"/>
   <generator uri="https://github.com/CuteLeaf/Firefly">Firefly v6.17.0</generator>
-    <entry>
-      <id>https://liu134921.github.io/posts/hello-world/</id>
-      <title type="text">Hello World</title>
-      <published>2026-12-05T00:00:00.000Z</published>
-      <updated>2026-12-05T00:00:00.000Z</updated>
-      <author><name>X_XGL_</name></author>
-      <link rel="alternate" href="https://liu134921.github.io/posts/hello-world/"/>
-      <summary type="text"></summary>
-      <content type="html"><![CDATA[<p>我的第一个文章！在Pages CMS上编辑。</p>]]></content>
-    </entry>
+
 </feed>

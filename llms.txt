@@ -1,5 +1,5 @@
-﻿# 芥舟小筑
-> 草芥为舟，小水洼里也能自在航行。
+﻿# 银盐简记
+> 写代码，读书，随手记点东西。
 
 ## Key Pages
 - [主页](https://liu134921.github.io/)
@@ -14,4 +14,3 @@
 - [打赏](https://liu134921.github.io/sponsor/): 如果我的内容对你有帮助，欢迎通过以下方式打赏我，你的支持是我持续创作的动力！
 
 ## Recent Posts
-- [Hello World](https://liu134921.github.io/posts/hello-world/)
