@@ -6,9 +6,9 @@
 - [归档](https://liu134921.github.io/archive/)
 - [关于我](https://liu134921.github.io/about/)
 - [友链](https://liu134921.github.io/friends/): 换友链的地方
-- [留言](https://liu134921.github.io/guestbook/): 路过就留句话，不用客气
-- [项目](https://liu134921.github.io/projects/): 折腾过的项目都放这儿
-- [打赏](https://liu134921.github.io/sponsor/): 文章有用就打赏一点，随缘。
+- [留言](https://liu134921.github.io/guestbook/): 站内留言板。有想说的，写在这里。
+- [项目](https://liu134921.github.io/projects/): 自己写过的项目列在这里
+- [打赏](https://liu134921.github.io/sponsor/): 打赏全凭自愿。
 
 ## Recent Posts
 - [开站](https://liu134921.github.io/posts/hello/): 换了个新地方，先占个位。
