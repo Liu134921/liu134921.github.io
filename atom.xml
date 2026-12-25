@@ -3,7 +3,7 @@
   <id>https://gravlens.zh.kg/</id>
   <title type="text">银盐简记</title>
   <subtitle type="text">写代码，读书，偶尔记点东西。</subtitle>
-  <updated>2026-12-20T00:00:00.000Z</updated>
+  <updated>2026-12-26T00:00:00.000Z</updated>
   <author><name>X_XGL_</name></author>
   <link rel="alternate" href="https://gravlens.zh.kg/"/>
   <link rel="self" href="https://gravlens.zh.kg/atom.xml"/>
@@ -11,11 +11,11 @@
     <entry>
       <id>https://gravlens.zh.kg/posts/hello/</id>
       <title type="text">开站</title>
-      <published>2026-12-20T00:00:00.000Z</published>
-      <updated>2026-12-20T00:00:00.000Z</updated>
+      <published>2026-12-26T00:00:00.000Z</published>
+      <updated>2026-12-26T00:00:00.000Z</updated>
       <author><name>X_XGL_</name></author>
       <link rel="alternate" href="https://gravlens.zh.kg/posts/hello/"/>
-      <summary type="text">换了个新地方，先占个位。</summary>
+      <summary type="text">开篇第一章。</summary>
       <content type="html"><![CDATA[<p>站点建好了，还没开始写文章。这篇先占个位。</p>]]></content>
     </entry>
 </feed>
