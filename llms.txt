@@ -2,13 +2,13 @@
 > 写代码，读书，偶尔记点东西。
 
 ## Key Pages
-- [主页](https://liu134921.github.io/)
-- [归档](https://liu134921.github.io/archive/)
-- [关于我](https://liu134921.github.io/about/)
-- [友链](https://liu134921.github.io/friends/): 换友链的地方
-- [留言](https://liu134921.github.io/guestbook/): 站内留言板。有想说的，写在这里。
-- [项目](https://liu134921.github.io/projects/): 自己写过的项目列在这里
-- [打赏](https://liu134921.github.io/sponsor/): 打赏全凭自愿。
+- [主页](https://gravlens.zh.kg/)
+- [归档](https://gravlens.zh.kg/archive/)
+- [关于我](https://gravlens.zh.kg/about/)
+- [友链](https://gravlens.zh.kg/friends/): 换友链的地方
+- [留言](https://gravlens.zh.kg/guestbook/): 站内留言板。有想说的，写在这里。
+- [项目](https://gravlens.zh.kg/projects/): 自己写过的项目列在这里
+- [打赏](https://gravlens.zh.kg/sponsor/): 打赏全凭自愿。
 
 ## Recent Posts
-- [开站](https://liu134921.github.io/posts/hello/): 换了个新地方，先占个位。
+- [开站](https://gravlens.zh.kg/posts/hello/): 换了个新地方，先占个位。
