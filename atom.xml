@@ -2,8 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://gravlens.zh.kg/</id>
   <title type="text">银盐简记</title>
-  <subtitle type="text">写代码，读书，偶尔记点东西。</subtitle>
-  <updated>2026-12-25T22:00:43.650Z</updated>
+  <subtitle type="text">银盐记录一切</subtitle>
+  <updated>2026-12-25T22:07:04.598Z</updated>
   <author><name>X_XGL_</name></author>
   <link rel="alternate" href="https://gravlens.zh.kg/"/>
   <link rel="self" href="https://gravlens.zh.kg/atom.xml"/>
